@@ -1,0 +1,22 @@
+{
+    "name": "com.polyphase.build.target.zip.archive",
+    "author": "Justin Jaro",
+    "description": "Adds a 'Project ZIP Archive' build target to the Polyphase editor. Zips the open project into Packaged/<projectName>.zip, honoring .gitignore. No external tools required.",
+    "version": "1.0.0",
+    "native": {
+        "target": "editor",
+        "sourceDir": "Source",
+        "binaryName": "com.polyphase.build.target.zip.archive",
+        "entrySymbol": "PolyphasePlugin_GetDesc",
+        "apiVersion": 4,
+        "resolveMode": "source",
+        "buildTargets": [
+            {
+                "id": "archive.zip",
+                "displayName": "Project ZIP Archive",
+                "category": "Archive"
+            }
+        ],
+        "binaries": []
+    }
+}
